@@ -5,6 +5,7 @@
     statement = var_stmt | expression ;
     var_stmt = def_var, [ "=", expression ] ;
     def_var = type, identifier ;
+    type = "var" | "void" ;
 
     expression = [ identifier, ( "=" | "+=" | "-=" | "*=" | "/=" | "%=" |
                  "<<=" | ">>=" | "&=" | "^=" | "|=" ) ], logical_or ;
@@ -29,7 +30,7 @@
 
     string = '"', { all characters }, '"' ;
     binary_number = "0" | "1" ;
-    octal_number = "0" | ,,, | "7" ;
+    octal_number = "0" | ... | "7" ;
     hex_number = digit | "a"  | ...  | "f" ;
     digit = "0" | "1" | ... | "9" ;
     alphabet = "A" | ... | "Z" | "a" | ... | "z" ;
